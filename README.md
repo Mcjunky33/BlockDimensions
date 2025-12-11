@@ -1,4 +1,4 @@
-# DimensionBlocker Mod (Fabric 1.21.9)
+# DimensionBlocker Mod
 
 ## English
 
